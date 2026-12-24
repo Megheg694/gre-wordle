@@ -1,0 +1,1 @@
+# GRE Wordle`n`nOpen index.html in your browser to play. Choose starting letters, guess the word from its definition, and use up to two hints per round. The game works offline.`n`nDictionary data comes from https://github.com/dwyl/english-words under the Unlicense. Vocabulary was extracted from the supplied Manhattan Prep PDF.
